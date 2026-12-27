@@ -1,0 +1,17 @@
+{
+  "name": "private-fitness-coach",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 4173",
+    "build": "tsc && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "start": "vite preview --host 0.0.0.0 --port 4173",
+    "icons": "python3 scripts/make-icons.py"
+  },
+  "devDependencies": {
+    "typescript": "~7.1.2",
+    "vite": "^8.4.5"
+  }
+}
